@@ -1,4 +1,9 @@
-data/
+/data/
 *.npz
 .DS_Store
 __pycache__/
+work/
+.nextflow*
+results_nf/
+results_test/
+pipeline_info/

@@ -90,3 +90,19 @@ python src/figures.py results
 
 ## Author
 Nour Rebahi, bioinformatics engineer · [LinkedIn](https://www.linkedin.com/in/nour-rebahi-6a886219a/)
+
+## Run with Nextflow
+
+The full workflow (windows, training, evaluation, figure) is also a Nextflow pipeline.
+
+Quick test on a tiny synthetic genome (about a minute on a laptop CPU):
+
+    nextflow run main.nf -profile test
+
+Full run on hg38 (needs `data/hg38.fa`, `data/hg38.fa.fai` and `data/te_labels.bed`):
+
+    nextflow run main.nf                 # inside the te_annot conda env
+    nextflow run main.nf -profile conda  # or let Nextflow build the env from environment.yml
+
+Options: `--epochs`, `--error_rate`, `--n_train`, `--outdir`. Outputs: `model.pt`, `metrics.json`, `train.log`, `results.png`.
+A `docker` profile is also available (`docker build -t te-annot .` first).
