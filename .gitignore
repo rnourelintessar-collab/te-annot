@@ -1,0 +1,4 @@
+data/
+*.npz
+.DS_Store
+__pycache__/

@@ -1,0 +1,72 @@
+device: mps
+class freq: {'nonTE': 0.5692, 'Alu': 0.1079, 'L1': 0.1554, 'SVA': 0.0018, 'LTR': 0.0854, 'DNA': 0.0586, 'Satellite': 0.0217}
+params: 1.96 M
+  ep0 step 0/937 loss 2.3360 (4s)
+  ep0 step 200/937 loss 0.7081 (108s)
+  ep0 step 400/937 loss 0.9246 (211s)
+  ep0 step 600/937 loss 0.8045 (316s)
+  ep0 step 800/937 loss 0.6847 (421s)
+epoch 0: loss 0.9219 | val macroF1 0.527 | TE-mask F1 0.641 | {'nonTE': 0.7659, 'Alu': 0.9553, 'L1': 0.5053, 'SVA': 0.3876, 'LTR': 0.077, 'DNA': 0.0906, 'Satellite': 0.9047} | 517s
+  ep1 step 0/937 loss 0.7537 (1s)
+  ep1 step 200/937 loss 0.8733 (104s)
+  ep1 step 400/937 loss 0.7776 (209s)
+  ep1 step 600/937 loss 0.9483 (332s)
+  ep1 step 800/937 loss 0.7893 (496s)
+epoch 1: loss 0.7457 | val macroF1 0.669 | TE-mask F1 0.713 | {'nonTE': 0.6604, 'Alu': 0.9647, 'L1': 0.6345, 'SVA': 0.8204, 'LTR': 0.423, 'DNA': 0.2304, 'Satellite': 0.9508} | 621s
+  ep2 step 0/937 loss 0.6828 (1s)
+  ep2 step 200/937 loss 0.5554 (123s)
+  ep2 step 400/937 loss 0.5635 (237s)
+  ep2 step 600/937 loss 0.5415 (351s)
+  ep2 step 800/937 loss 0.7531 (468s)
+epoch 2: loss 0.6629 | val macroF1 0.724 | TE-mask F1 0.751 | {'nonTE': 0.819, 'Alu': 0.9731, 'L1': 0.7263, 'SVA': 0.8393, 'LTR': 0.5033, 'DNA': 0.2556, 'Satellite': 0.9501} | 575s
+  ep3 step 0/937 loss 0.6393 (1s)
+  ep3 step 200/937 loss 0.6058 (110s)
+  ep3 step 400/937 loss 0.6283 (220s)
+  ep3 step 600/937 loss 0.5830 (334s)
+  ep3 step 800/937 loss 0.6359 (449s)
+epoch 3: loss 0.6045 | val macroF1 0.751 | TE-mask F1 0.775 | {'nonTE': 0.8195, 'Alu': 0.973, 'L1': 0.7151, 'SVA': 0.867, 'LTR': 0.5526, 'DNA': 0.3596, 'Satellite': 0.9677} | 561s
+  ep4 step 0/937 loss 0.5802 (1s)
+  ep4 step 200/937 loss 0.6181 (114s)
+  ep4 step 400/937 loss 0.4894 (228s)
+  ep4 step 600/937 loss 0.5832 (338s)
+  ep4 step 800/937 loss 0.5961 (442s)
+epoch 4: loss 0.5499 | val macroF1 0.776 | TE-mask F1 0.798 | {'nonTE': 0.8221, 'Alu': 0.9766, 'L1': 0.7757, 'SVA': 0.8876, 'LTR': 0.6114, 'DNA': 0.4004, 'Satellite': 0.9616} | 538s
+  ep5 step 0/937 loss 0.5223 (1s)
+  ep5 step 200/937 loss 0.5330 (104s)
+  ep5 step 400/937 loss 0.5634 (207s)
+  ep5 step 600/937 loss 0.5698 (310s)
+  ep5 step 800/937 loss 0.4926 (413s)
+epoch 5: loss 0.4943 | val macroF1 0.789 | TE-mask F1 0.808 | {'nonTE': 0.8258, 'Alu': 0.9787, 'L1': 0.7951, 'SVA': 0.8892, 'LTR': 0.6184, 'DNA': 0.4523, 'Satellite': 0.9632} | 509s
+  ep6 step 0/937 loss 0.4876 (1s)
+  ep6 step 200/937 loss 0.4164 (104s)
+  ep6 step 400/937 loss 0.4196 (207s)
+  ep6 step 600/937 loss 0.4811 (310s)
+  ep6 step 800/937 loss 0.4001 (591s)
+epoch 6: loss 0.4386 | val macroF1 0.798 | TE-mask F1 0.816 | {'nonTE': 0.8398, 'Alu': 0.9796, 'L1': 0.8038, 'SVA': 0.8995, 'LTR': 0.6458, 'DNA': 0.4667, 'Satellite': 0.9512} | 1604s
+  ep7 step 0/937 loss 0.4403 (1s)
+  ep7 step 200/937 loss 0.3881 (126s)
+  ep7 step 400/937 loss 0.3331 (447s)
+  ep7 step 600/937 loss 0.3395 (4355s)
+  ep7 step 800/937 loss 0.4070 (4460s)
+epoch 7: loss 0.3983 | val macroF1 0.801 | TE-mask F1 0.817 | {'nonTE': 0.8413, 'Alu': 0.9789, 'L1': 0.8071, 'SVA': 0.9063, 'LTR': 0.6495, 'DNA': 0.4675, 'Satellite': 0.9562} | 4559s
+Traceback (most recent call last):
+  File "/Users/rebahinour/te_annot/src/train.py", line 118, in <module>
+    Xte, Yte, _ = load(f.stem)
+                  ^^^^^^^^^^^^
+  File "/Users/rebahinour/te_annot/src/train.py", line 21, in load
+    z = np.load(dd / f"{name}.npz")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rebahinour/miniforge3/envs/te_annot/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 471, in load
+    ret = NpzFile(fid, own_fid=own_fid, allow_pickle=allow_pickle,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rebahinour/miniforge3/envs/te_annot/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 197, in __init__
+    _zip = zipfile_factory(fid)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rebahinour/miniforge3/envs/te_annot/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rebahinour/miniforge3/envs/te_annot/lib/python3.11/zipfile.py", line 1355, in __init__
+    self._RealGetContents()
+  File "/Users/rebahinour/miniforge3/envs/te_annot/lib/python3.11/zipfile.py", line 1422, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file

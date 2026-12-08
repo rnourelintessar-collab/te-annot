@@ -1,0 +1,10 @@
+name: te_annot
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - pytorch
+  - numpy
+  - pyfaidx
+  - tqdm
+  - matplotlib
+  - samtools
